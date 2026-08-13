@@ -210,13 +210,12 @@ CLERK_SECRET_KEY=
 
 # Server
 QDRANT_URL=
-QDRANT_API_KEY=
 
 # Ollama
 OLLAMA_BASE_URL=
 
 # Valkey
-VALKEY_URL=
+It is running inside the docker
 ```
 
 Do not commit secrets or API keys to GitHub.
